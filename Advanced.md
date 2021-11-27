@@ -1,8 +1,7 @@
-## Method to extend an object in a more advanced way
+## Events type-safe
 
 The new types offer some methods that will facilitate your development by auto-complete and also type-safe.
 
-e.g
 ```ts
 // @types/index.d.ts
 declare global {
