@@ -43,3 +43,16 @@ mp.events.add('playerReady', function (player) {
     <summary>See in action</summary>
     <img alt="So hidden image!" src="https://i.imgur.com/BhYHNjf.gif"/>
 </details>
+
+## Class prototype type-safe
+
+```ts
+// @types/index.d.ts
+declare global {
+    interface PlayerMp {
+        myMethod: () => void;
+    }
+}
+
+export {};
+```
