@@ -14,7 +14,7 @@ export {};
 ```
 <details>
     <summary>See in action</summary>
-    <img alt="So hidden image!" src="https://i.imgur.com/5BtP0t6.gif"/>
+    <img alt="See in action" src="https://i.imgur.com/5BtP0t6.gif"/>
 </details>
 
 ## Cancelable events type-safe.
@@ -41,7 +41,7 @@ mp.events.add('playerReady', function (player) {
 ```
 <details>
     <summary>See in action</summary>
-    <img alt="So hidden image!" src="https://i.imgur.com/BhYHNjf.gif"/>
+    <img alt="See in action" src="https://i.imgur.com/BhYHNjf.gif"/>
 </details>
 
 ## Class prototype type-safe
@@ -56,3 +56,8 @@ declare global {
 
 export {};
 ```
+
+<details>
+    <summary>See in action</summary>
+    <img alt="See in action" src="https://i.imgur.com/gWKtC6d.gif"/>
+</details>
