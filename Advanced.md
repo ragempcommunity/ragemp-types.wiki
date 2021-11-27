@@ -1,0 +1,1 @@
+## Method to extend an object in a more advanced way
